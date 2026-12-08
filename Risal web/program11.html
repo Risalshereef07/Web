@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Side Bar Example</title>
+
+    <style>
+        /* Anchor tag CSS */
+        a {
+            display: block;
+            text-decoration: none;
+            padding: 6px 8px 6px 10px;
+            color: white;
+        }
+
+        /* Side navigation bar CSS */
+        .side-nav {
+            height: 100%;
+            width: 100px;
+            padding-top: 20px;
+            background-color:green;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        /* Hover effect */
+        a:hover {
+            color: red;
+        }
+
+        /* Main content CSS */
+        .main {
+            margin-left: 100px;
+            padding: 0px 10px;
+            height: 2000px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Side Navigation Bar -->
+    <div class="side-nav">
+        <a href="#about">About Us</a>
+        <a href="#department">Departments</a>
+        <a href="#vision">Vision & Mission</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h1 id="about">About Us</h1>
+
+        <p>
+            Rajiv Gandhi Institute of Technology, named after the
+            late Prime Minister Sri Rajiv Gandhi, run by the
+            Government of Kerala, started functioning in 1991.
+            It has established a vast infrastructure and
+            put together a team of highly qualified faculty.
+        </p>
+
+        <h1 id="department">Departments</h1>
+        <p>Different departments are available in the institution.</p>
+
+        <h1 id="vision">Vision & Mission</h1>
+        <p>To provide quality education and develop skilled students.</p>
+
+        <h1 id="contact">Contact Us</h1>
+        <p>Contact the institution for more information.</p>
+
+    </div>
+
+</body>
+</html>
